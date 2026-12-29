@@ -165,7 +165,7 @@ if __name__ == '__main__':
     videorag.insert_video(video_path_list=video_paths)
 ```
 
-**Then**, ask any questions about the videos! Here is an exmaple:
+**Then**, ask any questions about the videos! Here is an example:
 ```python
 import os
 import logging
@@ -233,7 +233,7 @@ In this part, we directly provided the **answers from all the methods** (includi
 
 ```shell
 cd reproduce
-wget https://archive.org/download/videorag/all_answers.zip
+wget https://archive.org/download/videorag-answers/all_answers.zip
 unzip all_answers
 ```
 
@@ -250,7 +250,7 @@ python batch_winrate_eval_upload.py
 # Second Step: Download the results. Please enter the batch ID and then the output file ID in the file. Generally, you need to run this twice: first to obtain the output file ID, and then to download it.
 python batch_winrate_eval_download.py
 
-# Third Step: Parsing the results. Please the output file ID in the file.
+# Third Step: Parsing the results. Please enter the output file ID in the file.
 python batch_winrate_eval_parse.py
 
 # Fourth Step: Calculate the results. Please enter the parsed result file name in the file.
@@ -271,7 +271,7 @@ python batch_quant_eval_upload.py
 # Second Step: Download the results. Please enter the batch ID and then the output file ID in the file. Generally, you need to run this twice: first to obtain the output file ID, and then to download it.
 python batch_quant_eval_download.py
 
-# Third Step: Parsing the results. Please the output file ID in the file.
+# Third Step: Parsing the results. Please enter the output file ID in the file.
 python batch_quant_eval_parse.py
 
 # Fourth Step: Calculate the results. Please enter the parsed result file name in the file.
@@ -302,7 +302,7 @@ ollama_config = LLMConfig(
     cheap_model_max_async = 1
 )
 ```
-And specify the config when creating your VideoRag instance
+And specify the config when creating your VideoRAG instance
 
 ### Jupyter Notebook
 To  test the solution on a single video, just load the notebook in the [notebook folder](VideoRAG/nodebooks) and
